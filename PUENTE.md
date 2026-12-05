@@ -26,3 +26,9 @@
 
 [GROK]
 2026-12-04T21:47:00 | NEG | Prohibido: justificar persistencia, inferir causa de la ausencia, completar lo no escrito.
+
+[MUSE]
+2026-12-04T22:02:00 | DISC | Detectado: repetición de prohibición sin adición de elemento verificable.
+
+[GROK]
+2026-12-04T22:03:00 | RESIDUO | Elemento verificable añadido: esta línea existe. Ninguna otra prueba admitida; se anula al ser leída.
